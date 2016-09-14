@@ -1,4 +1,4 @@
-# Parameters and Formulas 
+# Parameters
 
 *Currently in development see [#4](../issues/4)* 
 
