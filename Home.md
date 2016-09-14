@@ -1,3 +1,3 @@
 # MatrixStudio wiki
 
-- [[Formula]]
+- [[Parameters]]
