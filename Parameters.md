@@ -2,7 +2,7 @@
 
 *Currently in development see [#4](../issues/4)* 
 
-MatrixStudio supports simulation parameters with constants (float, int, ulong) accessible from:
+MatrixStudio supports simulation parameters with constants (int, ulong) accessible from:
 - OpenCL kernels and libraries,
 - Tasks parameters and
 - Matrix parameters.
